@@ -10,6 +10,10 @@ NIM: 2605112114
 
 
 
+Kelas: CE-1F
+
+
+
 \## Deskripsi
 
 Repository Latihan Git dan GitHub untuk mata kuliah PTIK
