@@ -1,4 +1,4 @@
-\# Praktikum PTIK
+# Praktikum PTIK
 
 
 
@@ -14,13 +14,13 @@ Kelas: CE-1F
 
 
 
-\## Deskripsi
+## Deskripsi
 
 Repository Latihan Git dan GitHub untuk mata kuliah PTIK
 
 
 
-\## Riwayat Praktikum
+## Riwayat Praktikum
 
 * Pertemuan ini: belajar dasar Git
 * Target: memahami add, commit, log, dan push
