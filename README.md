@@ -27,7 +27,7 @@ Repository Latihan Git dan GitHub untuk mata kuliah PTIK
 
 
 
-\## Fitur Baru
+## Fitur Baru
 
 * Latihan membuat branch
 
